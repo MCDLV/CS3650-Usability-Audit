@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Arrivals — Zara</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+  >
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="catalog-page">
+    <div class="container">
+      <div class="catalog-header">
+        <p class="catalog-breadcrumb">NEW ARRIVALS / COLLECTIONS</p>
+        <h1 class="catalog-page__title">New Arrivals</h1>
+        <p class="catalog-page__count">2 results</p>
+      </div>
+
+      <div class="catalog-layout">
+        <!-- Left Filter Sidebar -->
+        <aside class="filter-sidebar" aria-label="Product Filters">
+          <div class="filter-top-controls">
+            <label class="filter-pickup">
+              <input type="checkbox" name="pickupToday">
+              <span class="filter-toggle-pill" aria-hidden="true"></span>
+              <span>
+                Pick up today at
+                <a href="index.html" class="inline-link">Store Locator</a>
+              </span>
+            </label>
+
+            <div class="filter-select-row">
+              <label for="catalog-sort" class="filter-select-label">Sort By:</label>
+              <select id="catalog-sort" name="sort" class="filter-select">
+                <option value="featured" selected>Featured</option>
+                <option value="price-low">Price: Low to High</option>
+                <option value="price-high">Price: High to Low</option>
+              </select>
+            </div>
+
+            <div class="filter-select-row">
+              <label for="catalog-view" class="filter-select-label">View:</label>
+              <select id="catalog-view" name="view" class="filter-select">
+                <option value="front" selected>Front</option>
+                <option value="back">Back</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-accordions">
+            <details class="filter-group">
+              <summary class="filter-group__summary">
+                <span>Category</span>
+                <span class="filter-group__sign" aria-hidden="true">+</span>
+              </summary>
+              <div class="filter-group__body">
+                <label class="filter-option"><input type="checkbox" name="category" value="seasonal-tops"> Seasonal Tops &amp; Layers</label>
+                <label class="filter-option"><input type="checkbox" name="category" value="denim-bottoms"> Denim &amp; Bottoms</label>
+                <label class="filter-option"><input type="checkbox" name="category" value="outerwear"> Outerwear</label>
+              </div>
+            </details>
+
+            <details class="filter-group">
+              <summary class="filter-group__summary">
+                <span>Brand</span>
+                <span class="filter-group__sign" aria-hidden="true">+</span>
+              </summary>
+              <div class="filter-group__body">
+                <label class="filter-option"><input type="checkbox" name="brand" value="studio"> Studio Collection</label>
+                <label class="filter-option"><input type="checkbox" name="brand" value="atelier"> Atelier Basics</label>
+              </div>
+            </details>
+
+            <details class="filter-group">
+              <summary class="filter-group__summary">
+                <span>Color</span>
+                <span class="filter-group__sign" aria-hidden="true">+</span>
+              </summary>
+              <div class="filter-group__body">
+                <label class="filter-option"><input type="checkbox" name="color" value="neutral"> Neutral</label>
+                <label class="filter-option"><input type="checkbox" name="color" value="charcoal"> Charcoal</label>
+                <label class="filter-option"><input type="checkbox" name="color" value="tan"> Tan</label>
+              </div>
+            </details>
+
+            <details class="filter-group">
+              <summary class="filter-group__summary">
+                <span>Price Range</span>
+                <span class="filter-group__sign" aria-hidden="true">+</span>
+              </summary>
+              <div class="filter-group__body">
+                <label class="filter-option"><input type="checkbox" name="price" value="under-50"> Under $50</label>
+                <label class="filter-option"><input type="checkbox" name="price" value="50-100"> $50 – $100</label>
+              </div>
+            </details>
+
+            <details class="filter-group">
+              <summary class="filter-group__summary">
+                <span>Collection</span>
+                <span class="filter-group__sign" aria-hidden="true">+</span>
+              </summary>
+              <div class="filter-group__body">
+                <label class="filter-option"><input type="checkbox" name="collection" value="season"> Season Collection</label>
+                <label class="filter-option"><input type="checkbox" name="collection" value="essentials"> Everyday Essentials</label>
+              </div>
+            </details>
+          </div>
+        </aside>
+
+        <!-- Right 2-Item Product Grid -->
+        <section class="catalog-products" aria-label="Products">
+          <div class="product-grid-2">
+            <article class="product-card">
+              <a href="/apparel/newarrivalspage.html" class="product-card__media" aria-label="Season Drop Relaxed Jacket">
+                <img
+                  src="https://as1.ftcdn.net/v2/jpg/20/87/13/20/1000_F_2087132007_PRVDZC1Mkt7glzxDQtnr8rsZT1kq5N5t.jpg"
+                  alt="Season Drop Relaxed Jacket"
+                >
+              </a>
+              <button type="button" class="product-card__fav" aria-label="Save Season Drop Relaxed Jacket to Favorites">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+              <div class="product-card__body">
+                <h2 class="product-card__brand">Studio Collection</h2>
+                <p class="product-card__name">
+                  <a href="/apparel/newarrivalspage.html">Season Drop Relaxed Jacket</a>
+                </p>
+                <p class="product-card__price">
+                  <span class="price-sale">$62.00</span>
+                  <span class="price-compare">$82.00</span>
+                </p>
+                <div class="product-card__swatches" role="group" aria-label="Color options">
+                  <span class="swatch swatch--charcoal"></span>
+                  <span class="swatch swatch--tan"></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <a href="/apparel/newarrivalspage.html" class="product-card__media" aria-label="New Release Essential Knit">
+                <img
+                  src="https://as1.ftcdn.net/v2/jpg/20/87/13/20/1000_F_2087132007_PRVDZC1Mkt7glzxDQtnr8rsZT1kq5N5t.jpg"
+                  alt="New Release Essential Knit"
+                >
+              </a>
+              <button type="button" class="product-card__fav" aria-label="Save New Release Essential Knit to Favorites">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+              </button>
+              <div class="product-card__body">
+                <h2 class="product-card__brand">Atelier Basics</h2>
+                <p class="product-card__name">
+                  <a href="/apparel/newarrivalspage.html">New Release Essential Knit</a>
+                </p>
+                <p class="product-card__price">
+                  <span class="price-sale">$42.00</span>
+                  <span class="price-compare">$55.00</span>
+                </p>
+                <div class="product-card__swatches" role="group" aria-label="Color options">
+                  <span class="swatch swatch--cream"></span>
+                  <span class="swatch swatch--navy"></span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div id="siteFooter"></div>
+  <script src="../js/folder-nav.js"></script>
+</body>
+
+</html>

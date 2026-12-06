@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Returns &amp; Exchanges — Zara</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+  >
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="returns-page">
+    <div class="container">
+      <div class="returns-header">
+        <p class="returns-breadcrumb">CUSTOMER CARE / RETURNS &amp; EXCHANGES</p>
+        <h1 class="returns-page__title">Returns &amp; Exchanges</h1>
+        <p class="returns-page__subtitle">
+          Start a return or size/color exchange within 30 days of delivery.
+        </p>
+      </div>
+
+      <!-- 3-Step Return & Exchange Overview -->
+      <section class="returns-steps-grid" aria-label="How Returns and Exchanges Work">
+        <article class="returns-step-card">
+          <div class="returns-step-card__icon">
+            <i class="fa-solid fa-clipboard-list" aria-hidden="true"></i>
+          </div>
+          <span class="returns-step-card__num">STEP 01</span>
+          <h2 class="returns-step-card__title">Select Order &amp; Item</h2>
+          <p class="returns-step-card__desc">
+            Enter your order number and choose whether you want a refund or an exchange size/color.
+          </p>
+        </article>
+
+        <article class="returns-step-card">
+          <div class="returns-step-card__icon">
+            <i class="fa-solid fa-box-open" aria-hidden="true"></i>
+          </div>
+          <span class="returns-step-card__num">STEP 02</span>
+          <h2 class="returns-step-card__title">Pack Unworn Items</h2>
+          <p class="returns-step-card__desc">
+            Include original tags and packaging in unworn, unwashed condition within 30 days.
+          </p>
+        </article>
+
+        <article class="returns-step-card">
+          <div class="returns-step-card__icon">
+            <i class="fa-solid fa-rotate" aria-hidden="true"></i>
+          </div>
+          <span class="returns-step-card__num">STEP 03</span>
+          <h2 class="returns-step-card__title">Ship or Drop Off</h2>
+          <p class="returns-step-card__desc">
+            Print your prepaid return label or drop off at a nearby location for refund or exchange processing.
+          </p>
+        </article>
+      </section>
+
+      <!-- Main Layout: Return/Exchange Request Form + Policy & Eligible Order -->
+      <div class="returns-layout">
+        <section class="returns-form-card" aria-labelledby="return-form-heading">
+          <div class="returns-form-card__header">
+            <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+            <h2 id="return-form-heading" class="returns-form-card__title">Start a Return or Exchange</h2>
+          </div>
+          <p class="returns-form-card__desc">
+            Complete the details below to generate a return or exchange request.
+          </p>
+
+          <form class="returns-form" action="order-tracking.html" method="get">
+            <div class="returns-grid-2">
+              <div class="returns-field">
+                <label for="ret-order-id">Order Number</label>
+                <input
+                  id="ret-order-id"
+                  name="orderId"
+                  type="text"
+                  value="ZR-2026-4312"
+                  required
+                >
+              </div>
+
+              <div class="returns-field">
+                <label for="ret-email">Email Address</label>
+                <input
+                  id="ret-email"
+                  name="email"
+                  type="email"
+                  value="jordan.sample@example.com"
+                  required
+                >
+              </div>
+            </div>
+
+            <div class="returns-field">
+              <span class="returns-field__label">Resolution Type</span>
+              <div class="returns-radio-row">
+                <label class="returns-radio-option">
+                  <input type="radio" name="resolution" value="return" checked>
+                  <i class="fa-solid fa-money-bill-transfer" aria-hidden="true"></i>
+                  <span>Return for Refund</span>
+                </label>
+
+                <label class="returns-radio-option">
+                  <input type="radio" name="resolution" value="exchange">
+                  <i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i>
+                  <span>Exchange Item</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="returns-grid-2">
+              <div class="returns-field">
+                <label for="ret-reason">Reason for Return / Exchange</label>
+                <select id="ret-reason" name="reason">
+                  <option value="size-small" selected>Too Small</option>
+                  <option value="size-large">Too Large</option>
+                  <option value="color-style">Different Color / Style Preferred</option>
+                  <option value="not-expected">Did Not Meet Expectations</option>
+                </select>
+              </div>
+
+              <div class="returns-field">
+                <label for="ret-exchange-size">Exchange Size (If Exchanging)</label>
+                <select id="ret-exchange-size" name="exchangeSize">
+                  <option value="none" selected>No Exchange (Refund Only)</option>
+                  <option value="S">Small (S)</option>
+                  <option value="M">Medium (M)</option>
+                  <option value="L">Large (L)</option>
+                  <option value="XL">X-Large (XL)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="returns-field">
+              <label for="ret-notes">Additional Notes (Optional)</label>
+              <textarea
+                id="ret-notes"
+                name="notes"
+                rows="3"
+                placeholder="Add any fit notes or item details..."
+              ></textarea>
+            </div>
+
+            <div class="returns-form__actions">
+              <button type="submit" class="btn-continue btn-continue--compact">Submit Request</button>
+            </div>
+          </form>
+        </section>
+
+        <aside class="returns-sidebar" aria-label="Return Policy and Eligible Item">
+          <div class="returns-info-card">
+            <h2 class="returns-info-card__title">
+              <i class="fa-solid fa-box" aria-hidden="true"></i>
+              <span>Recent Eligible Item</span>
+            </h2>
+
+            <div class="returns-item-box">
+              <div class="returns-item-box__thumb">
+                <img
+                  src="https://as1.ftcdn.net/v2/jpg/00/92/79/54/1000_F_92795421_ir2zEULHnZvMQsG6QYbYSEo1QRQBe2ED.jpg"
+                  alt="Structured Overshirt"
+                >
+              </div>
+              <div class="returns-item-box__details">
+                <p class="returns-item-box__name">Structured Overshirt</p>
+                <p class="returns-item-box__meta">Order #ZR-2026-4312 &bull; Size: L</p>
+                <p class="returns-item-box__meta">Color: Tan &bull; <strong>$64.00</strong></p>
+                <span class="returns-eligible-badge">
+                  <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                  <span>Eligible Through Dec 14, 2026</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="returns-info-card">
+            <h2 class="returns-info-card__title">
+              <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+              <span>Return &amp; Exchange Guidelines</span>
+            </h2>
+            <ul class="returns-policy-list">
+              <li>
+                <i class="fa-solid fa-check" aria-hidden="true"></i>
+                <span>Items must be unworn, unwashed, and have original tags attached.</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-check" aria-hidden="true"></i>
+                <span>Refunds return to your original payment method once received.</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-check" aria-hidden="true"></i>
+                <span>Size and color exchanges ship as soon as the return scan is logged.</span>
+              </li>
+            </ul>
+            <p class="returns-policy-help">
+              Need direct assistance? Visit <a href="customer-service.html" class="inline-link">Customer Service &amp; Contact Us</a>.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div id="siteFooter"></div>
+  <script src="../js/folder-nav.js"></script>
+</body>
+
+</html>

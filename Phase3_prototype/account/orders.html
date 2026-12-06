@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Tracking &amp; History — Zara</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+  >
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="orders-page">
+    <div class="container">
+      <div class="orders-header">
+        <p class="orders-breadcrumb">USER ACCOUNT / ORDERS</p>
+        <h1 class="orders-page__title">Order Tracking &amp; History</h1>
+        <p class="orders-page__subtitle">Track active shipments, review past purchases, and manage returns.</p>
+      </div>
+
+      <!-- Quick Lookup & Filter Bar -->
+      <section class="orders-toolbar" aria-label="Order Lookup and Filter">
+        <form class="orders-lookup" action="#active-shipment" method="get">
+          <label for="order-number-input" class="sr-only">Order number or tracking ID</label>
+          <div class="orders-lookup__field">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input
+              id="order-number-input"
+              name="order"
+              type="search"
+              placeholder="Search by order # (e.g. ZR-2026-4819)"
+            >
+          </div>
+          <button type="submit" class="btn-continue btn-continue--compact">Track Order</button>
+        </form>
+
+        <div class="orders-filter-pills" role="group" aria-label="Filter orders by status">
+          <span class="orders-pill orders-pill--active">
+            <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+            <span>All Orders (3)</span>
+          </span>
+          <span class="orders-pill">
+            <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
+            <span>In Transit (1)</span>
+          </span>
+          <span class="orders-pill">
+            <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+            <span>Delivered (2)</span>
+          </span>
+        </div>
+      </section>
+
+      <!-- Active Shipment Tracker -->
+      <section id="active-shipment" class="order-card order-card--featured" aria-label="Active Order Tracker">
+        <div class="order-card__top">
+          <div class="order-card__meta">
+            <span class="order-id">Order #ZR-2026-4819</span>
+            <span class="order-date">
+              <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+              Placed Nov 28, 2026
+            </span>
+            <span class="order-total">$98.00</span>
+          </div>
+
+          <span class="order-status order-status--transit">
+            <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
+            <span>In Transit</span>
+          </span>
+        </div>
+
+        <!-- 4-Step Progress Timeline -->
+        <div class="tracking-steps" role="region" aria-label="Shipment progress">
+          <div class="tracking-step tracking-step--done">
+            <div class="tracking-step__icon">
+              <i class="fa-solid fa-receipt" aria-hidden="true"></i>
+            </div>
+            <span class="tracking-step__label">Confirmed</span>
+            <span class="tracking-step__sub">Nov 28</span>
+          </div>
+
+          <div class="tracking-step tracking-step--done">
+            <div class="tracking-step__icon">
+              <i class="fa-solid fa-box-open" aria-hidden="true"></i>
+            </div>
+            <span class="tracking-step__label">Packed</span>
+            <span class="tracking-step__sub">Nov 29</span>
+          </div>
+
+          <div class="tracking-step tracking-step--active">
+            <div class="tracking-step__icon">
+              <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
+            </div>
+            <span class="tracking-step__label">Out for Delivery</span>
+            <span class="tracking-step__sub">Est. Dec 3</span>
+          </div>
+
+          <div class="tracking-step">
+            <div class="tracking-step__icon">
+              <i class="fa-solid fa-house-chimney-check" aria-hidden="true"></i>
+            </div>
+            <span class="tracking-step__label">Delivered</span>
+            <span class="tracking-step__sub">Pending</span>
+          </div>
+        </div>
+
+        <div class="order-card__content">
+          <div class="order-items-preview">
+            <div class="order-thumb">
+              <img
+                src="https://as1.ftcdn.net/v2/jpg/03/42/77/10/1000_F_342771046_4RKe6ZxAEbGCKlJJtXf3vOdAUI3deO8Y.jpg"
+                alt="Ribbed Knit Cardigan Top"
+              >
+            </div>
+            <div class="order-item-summary">
+              <h2 class="order-item-summary__title">Ribbed Knit Cardigan Top + 1 more item</h2>
+              <p class="order-item-summary__meta">
+                <i class="fa-solid fa-barcode" aria-hidden="true"></i>
+                Carrier: Standard Ground &bull; Tracking: <strong>1Z999AA10123456784</strong>
+              </p>
+              <p class="order-item-summary__meta">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                Shipping to: Clinton, UT 84015
+              </p>
+            </div>
+          </div>
+
+          <div class="order-card__actions">
+            <a href="thank-you.component.html" class="order-action-btn order-action-btn--primary">
+              <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+              <span>View Receipt</span>
+            </a>
+            <a href="index.html" class="order-action-btn">
+              <i class="fa-solid fa-headset" aria-hidden="true"></i>
+              <span>Need Help</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Past Order History List -->
+      <section class="order-history-section" aria-label="Past Orders">
+        <h2 class="orders-section-heading">Past Orders</h2>
+
+        <article class="order-card">
+          <div class="order-card__top">
+            <div class="order-card__meta">
+              <span class="order-id">Order #ZR-2026-4312</span>
+              <span class="order-date">
+                <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                Placed Nov 10, 2026
+              </span>
+              <span class="order-total">$64.00</span>
+            </div>
+
+            <span class="order-status order-status--delivered">
+              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+              <span>Delivered</span>
+            </span>
+          </div>
+
+          <div class="order-card__content">
+            <div class="order-items-preview">
+              <div class="order-thumb">
+                <img
+                  src="https://as1.ftcdn.net/v2/jpg/00/92/79/54/1000_F_92795421_ir2zEULHnZvMQsG6QYbYSEo1QRQBe2ED.jpg"
+                  alt="Structured Overshirt"
+                >
+              </div>
+              <div class="order-item-summary">
+                <h3 class="order-item-summary__title">Structured Overshirt</h3>
+                <p class="order-item-summary__meta">
+                  <i class="fa-solid fa-box" aria-hidden="true"></i>
+                  Size: L &bull; Color: Tan &bull; Qty: 1
+                </p>
+                <p class="order-item-summary__meta">
+                  <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                  Delivered on Nov 14, 2026
+                </p>
+              </div>
+            </div>
+
+            <div class="order-card__actions">
+              <a href="bag.html" class="order-action-btn order-action-btn--primary">
+                <i class="fa-solid fa-rotate-right" aria-hidden="true"></i>
+                <span>Buy Again</span>
+              </a>
+              <a href="index.html" class="order-action-btn">
+                <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+                <span>Start Return</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="order-card">
+          <div class="order-card__top">
+            <div class="order-card__meta">
+              <span class="order-id">Order #ZR-2026-3980</span>
+              <span class="order-date">
+                <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                Placed Oct 22, 2026
+              </span>
+              <span class="order-total">$44.00</span>
+            </div>
+
+            <span class="order-status order-status--delivered">
+              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+              <span>Delivered</span>
+            </span>
+          </div>
+
+          <div class="order-card__content">
+            <div class="order-items-preview">
+              <div class="order-thumb">
+                <img
+                  src="https://as2.ftcdn.net/v2/jpg/05/56/99/31/1000_F_556993138_Uh9Y1MrCq735Levr4n2w0ItSi4eQBeZv.jpg"
+                  alt="Structured Crossbody &amp; Belt Set"
+                >
+              </div>
+              <div class="order-item-summary">
+                <h3 class="order-item-summary__title">Structured Crossbody &amp; Belt Set</h3>
+                <p class="order-item-summary__meta">
+                  <i class="fa-solid fa-box" aria-hidden="true"></i>
+                  One Size &bull; Color: Cream &bull; Qty: 1
+                </p>
+                <p class="order-item-summary__meta">
+                  <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                  Delivered on Oct 26, 2026
+                </p>
+              </div>
+            </div>
+
+            <div class="order-card__actions">
+              <a href="bag.html" class="order-action-btn order-action-btn--primary">
+                <i class="fa-solid fa-rotate-right" aria-hidden="true"></i>
+                <span>Buy Again</span>
+              </a>
+              <a href="thank-you.component.html" class="order-action-btn">
+                <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+                <span>Order Details</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <div id="siteFooter"></div>
+  <script src="../js/folder-nav.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zara</title>
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+
+<body>
+    <div id="site-header"></div>
+
+    <main class="auth-page">
+        <div class="container">
+            <section class="auth-card" aria-labelledby="sign-in-heading">
+                <h1 id="sign-in-heading" class="auth-card__title">SIGN IN</h1>
+
+                <form class="auth-form" action="/login" method="post">
+                    <div class="auth-field">
+                        <label for="signin-email" class="sr-only">Email (Required)</label>
+                        <input id="signin-email" name="email" type="email" placeholder="Email (Required)" required>
+                    </div>
+
+                    <div class="auth-field auth-field--password">
+                        <label for="signin-password" class="sr-only">Password (Required)</label>
+                        <input id="signin-password" name="password" type="password" placeholder="Password (Required)"
+                            required>
+                        <button type="button" class="password-toggle" aria-label="Toggle password visibility"
+                            aria-pressed="false">
+                            &#128065;
+                        </button>
+                    </div>
+
+                    <label class="auth-checkbox">
+                        <input type="checkbox" name="staySignedIn" checked>
+                        <span>
+                            <strong>Stay signed in</strong>
+                            <small class="auth-checkbox__hint">Uncheck if using a public device</small>
+                        </span>
+                    </label>
+
+                    <button type="submit" class="auth-btn auth-btn--primary">SIGN IN</button>
+
+                    <div class="auth-links">
+                        <a href="/signup" class="auth-link">Sign Up</a>
+                        <a href="/forgot-password" class="auth-link">Forgot Password?</a>
+                    </div>
+
+                    <div class="auth-divider" role="separator" aria-label="or">
+                        <span>or</span>
+                    </div>
+
+                    <a href="/final-checkout.html" class="auth-btn auth-btn--primary">CHECKOUT AS GUEST</a>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <div id="siteFooter"></div>
+    <script src="js/nav.js"></script>
+</body>
+
+</html>

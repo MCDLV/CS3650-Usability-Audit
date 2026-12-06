@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wishlist / Favorites — Zara</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+  >
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="wishlist-page">
+    <div class="container">
+      <div class="wishlist-header">
+        <p class="wishlist-breadcrumb">USER ACCOUNT / WISHLIST</p>
+        <h1 class="wishlist-page__title">Wishlist &amp; Favorites</h1>
+        <p class="wishlist-page__subtitle">Saved pieces ready to move into your bag whenever you are.</p>
+      </div>
+
+      <!-- Summary Strip -->
+      <section class="wishlist-toolbar" aria-label="Wishlist Summary and Actions">
+        <div class="wishlist-count">
+          <i class="fa-solid fa-heart" aria-hidden="true"></i>
+          <span><strong>3 Saved Items</strong></span>
+          <span class="wishlist-count__sep">&bull;</span>
+          <span>Estimated Total: <strong>$146.24</strong></span>
+        </div>
+
+        <div class="wishlist-toolbar__actions">
+          <a href="/bag.html" class="wishlist-btn wishlist-btn--primary">
+            <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+            <span>Go to Bag</span>
+          </a>
+          <a href="catalog.html" class="wishlist-btn wishlist-btn--secondary">
+            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+            <span>Continue Shopping</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Saved Items Grid -->
+      <section class="wishlist-grid" aria-label="Saved Wishlist Items">
+        <article class="wishlist-card">
+          <a href="/bag.html" class="wishlist-card__media" aria-label="Ribbed Knit Cardigan Top">
+            <img
+              src="https://as1.ftcdn.net/v2/jpg/03/42/77/10/1000_F_342771046_4RKe6ZxAEbGCKlJJtXf3vOdAUI3deO8Y.jpg"
+              alt="Ribbed Knit Cardigan Top"
+            >
+          </a>
+
+          <button
+            type="button"
+            class="wishlist-card__remove"
+            aria-label="Remove Ribbed Knit Cardigan Top from wishlist"
+            title="Remove item"
+          >
+            <i class="fa-regular fa-trash-can" aria-hidden="true"></i>
+          </button>
+
+          <div class="wishlist-card__body">
+            <p class="wishlist-card__brand">Studio Collection</p>
+            <h2 class="wishlist-card__title">
+              <a href="/bag.html">Ribbed Knit Cardigan Top</a>
+            </h2>
+            <p class="wishlist-card__price">
+              <span class="price-sale">$30.00</span>
+              <span class="price-compare">$40.00</span>
+            </p>
+            <p class="wishlist-card__stock">
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+              <span>In Stock</span>
+            </p>
+
+            <div class="wishlist-card__selectors">
+              <div class="wishlist-select-wrap">
+                <label for="wish-size-1" class="sr-only">Size</label>
+                <select id="wish-size-1" name="size" class="wishlist-select">
+                  <option value="S">Size: S</option>
+                  <option value="M" selected>Size: M</option>
+                  <option value="L">Size: L</option>
+                </select>
+              </div>
+
+              <div class="wishlist-select-wrap">
+                <label for="wish-color-1" class="sr-only">Color</label>
+                <select id="wish-color-1" name="color" class="wishlist-select">
+                  <option value="tan" selected>Color: Tan</option>
+                  <option value="charcoal">Color: Charcoal</option>
+                </select>
+              </div>
+            </div>
+
+            <a href="/bag.html" class="wishlist-card__cta">
+              <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+              <span>Move to Bag</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="wishlist-card">
+          <a href="/bag.html" class="wishlist-card__media" aria-label="Structured Overshirt">
+            <img
+              src="https://as1.ftcdn.net/v2/jpg/00/92/79/54/1000_F_92795421_ir2zEULHnZvMQsG6QYbYSEo1QRQBe2ED.jpg"
+              alt="Structured Overshirt"
+            >
+          </a>
+
+          <button
+            type="button"
+            class="wishlist-card__remove"
+            aria-label="Remove Structured Overshirt from wishlist"
+            title="Remove item"
+          >
+            <i class="fa-regular fa-trash-can" aria-hidden="true"></i>
+          </button>
+
+          <div class="wishlist-card__body">
+            <p class="wishlist-card__brand">Atelier Basics</p>
+            <h2 class="wishlist-card__title">
+              <a href="/bag.html">Structured Overshirt</a>
+            </h2>
+            <p class="wishlist-card__price">
+              <span class="price-sale">$64.00</span>
+              <span class="price-compare">$85.00</span>
+            </p>
+            <p class="wishlist-card__stock">
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+              <span>In Stock</span>
+            </p>
+
+            <div class="wishlist-card__selectors">
+              <div class="wishlist-select-wrap">
+                <label for="wish-size-2" class="sr-only">Size</label>
+                <select id="wish-size-2" name="size" class="wishlist-select">
+                  <option value="M">Size: M</option>
+                  <option value="L" selected>Size: L</option>
+                  <option value="XL">Size: XL</option>
+                </select>
+              </div>
+
+              <div class="wishlist-select-wrap">
+                <label for="wish-color-2" class="sr-only">Color</label>
+                <select id="wish-color-2" name="color" class="wishlist-select">
+                  <option value="tan" selected>Color: Tan</option>
+                  <option value="cream">Color: Cream</option>
+                </select>
+              </div>
+            </div>
+
+            <a href="/bag.html" class="wishlist-card__cta">
+              <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+              <span>Move to Bag</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="wishlist-card">
+          <a href="/bag.html" class="wishlist-card__media" aria-label="Leather Everyday Loafer">
+            <img
+              src="https://as2.ftcdn.net/v2/jpg/05/56/99/31/1000_F_556993138_Uh9Y1MrCq735Levr4n2w0ItSi4eQBeZv.jpg"
+              alt="Leather Everyday Loafer"
+            >
+          </a>
+
+          <button
+            type="button"
+            class="wishlist-card__remove"
+            aria-label="Remove Leather Everyday Loafer from wishlist"
+            title="Remove item"
+          >
+            <i class="fa-regular fa-trash-can" aria-hidden="true"></i>
+          </button>
+
+          <div class="wishlist-card__body">
+            <p class="wishlist-card__brand">Studio Collection</p>
+            <h2 class="wishlist-card__title">
+              <a href="/bag.html">Leather Everyday Loafer</a>
+            </h2>
+            <p class="wishlist-card__price">
+              <span class="price-sale">$52.24</span>
+              <span class="price-compare">$68.00</span>
+            </p>
+            <p class="wishlist-card__stock wishlist-card__stock--low">
+              <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+              <span>Few Left</span>
+            </p>
+
+            <div class="wishlist-card__selectors">
+              <div class="wishlist-select-wrap">
+                <label for="wish-size-3" class="sr-only">Size</label>
+                <select id="wish-size-3" name="size" class="wishlist-select">
+                  <option value="8">Size: 8</option>
+                  <option value="9" selected>Size: 9</option>
+                  <option value="10">Size: 10</option>
+                </select>
+              </div>
+
+              <div class="wishlist-select-wrap">
+                <label for="wish-color-3" class="sr-only">Color</label>
+                <select id="wish-color-3" name="color" class="wishlist-select">
+                  <option value="charcoal" selected>Color: Charcoal</option>
+                  <option value="tan">Color: Tan</option>
+                </select>
+              </div>
+            </div>
+
+            <a href="/bag.html" class="wishlist-card__cta">
+              <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+              <span>Move to Bag</span>
+            </a>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <div id="siteFooter"></div>
+  <script src="../js/folder-nav.js"></script>
+</body>
+
+</html>

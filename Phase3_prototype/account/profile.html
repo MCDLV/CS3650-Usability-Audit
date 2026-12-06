@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile &amp; Settings — Zara</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+  >
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="profile-page">
+    <div class="container">
+      <!-- Theme Mode Radios (Regular Mode default; Dark Mode previews dark card styling) -->
+      <input type="radio" id="mode-regular" name="displayMode" class="mode-radio" checked>
+      <input type="radio" id="mode-dark" name="displayMode" class="mode-radio">
+
+      <div class="profile-header">
+        <p class="profile-breadcrumb">USER ACCOUNT / PROFILE &amp; SETTINGS</p>
+        <h1 class="profile-page__title">User Profile &amp; Settings</h1>
+        <p class="profile-page__subtitle">Manage your dummy account details, sizing preferences, notifications, and display mode.</p>
+      </div>
+
+      <div class="profile-layout">
+        <!-- Left Profile Summary Card -->
+        <aside class="profile-sidebar" aria-label="Account Overview">
+          <div class="profile-identity-card">
+            <div class="profile-avatar" aria-hidden="true">
+              <i class="fa-regular fa-user"></i>
+            </div>
+            <h2 class="profile-name">Jordan Sample</h2>
+            <p class="profile-handle">@jordan.sample</p>
+            <p class="profile-email">
+              <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+              <span>jordan.sample@example.com</span>
+            </p>
+
+            <div class="profile-stats">
+              <div class="profile-stat">
+                <strong>3</strong>
+                <span>Orders</span>
+              </div>
+              <div class="profile-stat">
+                <strong>6</strong>
+                <span>Saved Items</span>
+              </div>
+              <div class="profile-stat">
+                <strong>2</strong>
+                <span>Addresses</span>
+              </div>
+            </div>
+
+            <nav class="profile-quick-links" aria-label="Account Shortcuts">
+              <a href="order-tracking.html" class="profile-quick-link">
+                <i class="fa-solid fa-box" aria-hidden="true"></i>
+                <span>Order Tracking &amp; History</span>
+              </a>
+              <a href="bag.html" class="profile-quick-link">
+                <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                <span>Saved Favorites</span>
+              </a>
+              <a href="sign-in.component.html" class="profile-quick-link">
+                <i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i>
+                <span>Sign Out</span>
+              </a>
+            </nav>
+          </div>
+        </aside>
+
+        <!-- Right Settings Panels -->
+        <div class="profile-sections">
+          <!-- Display Mode Setting (Regular Mode vs. Dark Mode) -->
+          <section class="settings-card settings-card--themeable" aria-labelledby="appearance-heading">
+            <div class="settings-card__header">
+              <i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i>
+              <h2 id="appearance-heading" class="settings-card__title">Appearance &amp; Display Mode</h2>
+            </div>
+            <p class="settings-card__desc">Switch between Regular Mode and Dark Mode for your account workspace.</p>
+
+            <div class="theme-mode-options">
+              <label for="mode-regular" class="theme-mode-option">
+                <i class="fa-regular fa-sun" aria-hidden="true"></i>
+                <span class="theme-mode-option__text">
+                  <strong>Regular Mode</strong>
+                  <small>Standard bright light background (#ffffff / #f4f4f4)</small>
+                </span>
+              </label>
+
+              <label for="mode-dark" class="theme-mode-option">
+                <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                <span class="theme-mode-option__text">
+                  <strong>Dark Mode</strong>
+                  <small>Low-glare dark surface preview for settings cards</small>
+                </span>
+              </label>
+            </div>
+          </section>
+
+          <!-- Personal Information Form -->
+          <section class="settings-card settings-card--themeable" aria-labelledby="personal-info-heading">
+            <div class="settings-card__header">
+              <i class="fa-regular fa-id-card" aria-hidden="true"></i>
+              <h2 id="personal-info-heading" class="settings-card__title">Personal Information</h2>
+            </div>
+
+            <form class="settings-form" action="#saved-notice" method="get">
+              <div class="settings-grid-2">
+                <div class="settings-field">
+                  <label for="profile-fname">First Name</label>
+                  <input id="profile-fname" name="firstName" type="text" value="Jordan">
+                </div>
+
+                <div class="settings-field">
+                  <label for="profile-lname">Last Name</label>
+                  <input id="profile-lname" name="lastName" type="text" value="Sample">
+                </div>
+              </div>
+
+              <div class="settings-grid-2">
+                <div class="settings-field">
+                  <label for="profile-email">Email Address</label>
+                  <input id="profile-email" name="email" type="email" value="jordan.sample@example.com">
+                </div>
+
+                <div class="settings-field">
+                  <label for="profile-phone">Phone Number</label>
+                  <input id="profile-phone" name="phone" type="tel" value="(801) 555-0194">
+                </div>
+              </div>
+
+              <div class="settings-field">
+                <label for="profile-bio">Shopping Note / Fit Preference</label>
+                <input
+                  id="profile-bio"
+                  name="note"
+                  type="text"
+                  value="Prefer relaxed tops and mid-rise denim"
+                >
+              </div>
+
+              <div class="settings-actions">
+                <button type="submit" class="btn-continue btn-continue--compact">Save Profile</button>
+              </div>
+            </form>
+          </section>
+
+          <!-- Shopping & Sizing Preferences -->
+          <section class="settings-card settings-card--themeable" aria-labelledby="preferences-heading">
+            <div class="settings-card__header">
+              <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+              <h2 id="preferences-heading" class="settings-card__title">Shopping &amp; Sizing Preferences</h2>
+            </div>
+
+            <div class="settings-grid-3">
+              <div class="settings-field">
+                <label for="pref-top-size">Default Top Size</label>
+                <select id="pref-top-size" name="topSize">
+                  <option value="S">Small (S)</option>
+                  <option value="M" selected>Medium (M)</option>
+                  <option value="L">Large (L)</option>
+                  <option value="XL">X-Large (XL)</option>
+                </select>
+              </div>
+
+              <div class="settings-field">
+                <label for="pref-waist">Default Waist / Bottoms</label>
+                <select id="pref-waist" name="waistSize">
+                  <option value="28">28</option>
+                  <option value="30">30</option>
+                  <option value="31" selected>31</option>
+                  <option value="32">32</option>
+                  <option value="34">34</option>
+                </select>
+              </div>
+
+              <div class="settings-field">
+                <label for="pref-currency">Currency &amp; Region</label>
+                <select id="pref-currency" name="currency">
+                  <option value="USD" selected>USD ($) — United States</option>
+                  <option value="CAD">CAD ($) — Canada</option>
+                  <option value="EUR">EUR (€) — Europe</option>
+                </select>
+              </div>
+            </div>
+          </section>
+
+          <!-- Notifications & Security Toggles -->
+          <section class="settings-card settings-card--themeable" aria-labelledby="notifications-heading">
+            <div class="settings-card__header">
+              <i class="fa-regular fa-bell" aria-hidden="true"></i>
+              <h2 id="notifications-heading" class="settings-card__title">Notifications &amp; Privacy</h2>
+            </div>
+
+            <div class="toggle-list">
+              <label class="toggle-row">
+                <span class="toggle-row__info">
+                  <strong><i class="fa-solid fa-truck-fast" aria-hidden="true"></i> Shipment &amp; Delivery Alerts</strong>
+                  <small>Receive status updates when orders ship or arrive</small>
+                </span>
+                <input type="checkbox" name="notifyShipping" checked>
+                <span class="toggle-switch" aria-hidden="true"></span>
+              </label>
+
+              <label class="toggle-row">
+                <span class="toggle-row__info">
+                  <strong><i class="fa-solid fa-tags" aria-hidden="true"></i> New Arrivals &amp; Markdowns</strong>
+                  <small>Get notified about seasonal drops and special prices</small>
+                </span>
+                <input type="checkbox" name="notifySales">
+                <span class="toggle-switch" aria-hidden="true"></span>
+              </label>
+
+              <label class="toggle-row">
+                <span class="toggle-row__info">
+                  <strong><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Two-Step Sign-In Prompt</strong>
+                  <small>Require verification code on unrecognized devices</small>
+                </span>
+                <input type="checkbox" name="twoFactor" checked>
+                <span class="toggle-switch" aria-hidden="true"></span>
+              </label>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="siteFooter"></div>
+  <script src="../js/folder-nav.js"></script>
+</body>
+
+</html>

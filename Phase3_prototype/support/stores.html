@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Store Locator — Zara</title>
+  <link rel="stylesheet" href="../css/site.css">
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+  >
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="locator-page">
+    <div class="container">
+      <div class="locator-header">
+        <p class="locator-breadcrumb">CUSTOMER CARE / STORE LOCATOR</p>
+        <h1 class="locator-page__title">Store Locator</h1>
+        <p class="locator-page__subtitle">
+          Find nearby stores for same-day pickup, in-person returns, and styling assistance.
+        </p>
+      </div>
+
+      <!-- Simple Search & Filter Bar -->
+      <section class="locator-search-bar" aria-label="Search Stores by City or ZIP">
+        <form class="locator-search-form" action="#store-results" method="get">
+          <div class="locator-search-form__input">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <label for="store-zip-input" class="sr-only">Enter city, state, or ZIP code</label>
+            <input
+              id="store-zip-input"
+              name="location"
+              type="search"
+              placeholder="Enter city or ZIP code (e.g. 84015 or Salt Lake City)"
+            >
+          </div>
+
+          <div class="locator-search-form__select">
+            <label for="store-radius" class="sr-only">Search radius</label>
+            <select id="store-radius" name="radius">
+              <option value="15">Within 15 miles</option>
+              <option value="25" selected>Within 25 miles</option>
+              <option value="50">Within 50 miles</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-continue btn-continue--compact">Find Stores</button>
+        </form>
+      </section>
+
+      <!-- Store List + Simple Map Preview Panel -->
+      <div id="store-results" class="locator-layout">
+        <section class="store-list" aria-label="Store Locations">
+          <article class="store-card store-card--selected">
+            <div class="store-card__top">
+              <div>
+                <h2 class="store-card__name">
+                  <i class="fa-solid fa-store" aria-hidden="true"></i>
+                  <span>Layton Hills Boutique</span>
+                </h2>
+                <p class="store-card__distance">3.8 mi away &bull; Pickup Available Today</p>
+              </div>
+              <span class="store-badge store-badge--open">Open Today</span>
+            </div>
+
+            <p class="store-card__address">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <span>1201 N Hill Field Rd, Suite 140, Layton, UT 84041</span>
+            </p>
+            <p class="store-card__meta">
+              <i class="fa-regular fa-clock" aria-hidden="true"></i>
+              <span>Today: 10:00 AM – 9:00 PM</span>
+            </p>
+            <p class="store-card__meta">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <span>(801) 555-0148</span>
+            </p>
+
+            <div class="store-card__tags">
+              <span class="store-tag"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> In-Store Pickup</span>
+              <span class="store-tag"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Returns &amp; Exchanges</span>
+            </div>
+
+            <div class="store-card__actions">
+              <a href="catalog.html" class="store-btn store-btn--primary">Shop Pickup Items</a>
+              <a href="customer-service.html" class="store-btn">Store Contact</a>
+            </div>
+          </article>
+
+          <article class="store-card">
+            <div class="store-card__top">
+              <div>
+                <h2 class="store-card__name">
+                  <i class="fa-solid fa-store" aria-hidden="true"></i>
+                  <span>Downtown Flagship Studio</span>
+                </h2>
+                <p class="store-card__distance">21.4 mi away &bull; Pickup Available Today</p>
+              </div>
+              <span class="store-badge">Open Today</span>
+            </div>
+
+            <p class="store-card__address">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <span>50 S Main St, Suite 210, Salt Lake City, UT 84144</span>
+            </p>
+            <p class="store-card__meta">
+              <i class="fa-regular fa-clock" aria-hidden="true"></i>
+              <span>Today: 10:00 AM – 8:00 PM</span>
+            </p>
+            <p class="store-card__meta">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <span>(801) 555-0176</span>
+            </p>
+
+            <div class="store-card__tags">
+              <span class="store-tag"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> In-Store Pickup</span>
+              <span class="store-tag"><i class="fa-solid fa-shirt" aria-hidden="true"></i> Full Apparel &amp; Shoes</span>
+            </div>
+
+            <div class="store-card__actions">
+              <a href="catalog.html" class="store-btn store-btn--primary">Shop Pickup Items</a>
+              <a href="customer-service.html" class="store-btn">Store Contact</a>
+            </div>
+          </article>
+
+          <article class="store-card">
+            <div class="store-card__top">
+              <div>
+                <h2 class="store-card__name">
+                  <i class="fa-solid fa-store" aria-hidden="true"></i>
+                  <span>South Valley Lifestyle Store</span>
+                </h2>
+                <p class="store-card__distance">34.2 mi away &bull; Limited Sizes</p>
+              </div>
+              <span class="store-badge">Open Today</span>
+            </div>
+
+            <p class="store-card__address">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <span>10450 S State St, Suite 115, Sandy, UT 84070</span>
+            </p>
+            <p class="store-card__meta">
+              <i class="fa-regular fa-clock" aria-hidden="true"></i>
+              <span>Today: 11:00 AM – 8:00 PM</span>
+            </p>
+            <p class="store-card__meta">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <span>(801) 555-0191</span>
+            </p>
+
+            <div class="store-card__tags">
+              <span class="store-tag"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Returns &amp; Exchanges</span>
+            </div>
+
+            <div class="store-card__actions">
+              <a href="catalog.html" class="store-btn store-btn--primary">Shop Pickup Items</a>
+              <a href="customer-service.html" class="store-btn">Store Contact</a>
+            </div>
+          </article>
+        </section>
+
+        <!-- Simple Map Placeholder Panel -->
+        <aside class="locator-map-panel" aria-label="Store Map Preview">
+          <div class="locator-map-box">
+            <div class="locator-map-box__inner">
+              <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+              <h2 class="locator-map-box__title">Map Preview</h2>
+              <p class="locator-map-box__text">
+                Selected Store: <strong>Layton Hills Boutique</strong><br>
+                1201 N Hill Field Rd, Layton, UT 84041
+              </p>
+              <a href="returns-exchanges.html" class="store-btn">
+                <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+                <span>In-Store Return Info</span>
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div id="siteFooter"></div>
+  <script src="../js/folder-nav.js"></script>
+</body>
+
+</html>

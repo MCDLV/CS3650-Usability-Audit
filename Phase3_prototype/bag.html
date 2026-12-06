@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zara</title>
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+
+<body>
+    <div id="site-header"></div>
+    <main class="bag-page">
+        <div class="container">
+            <h1 class="bag-page__title">YOUR BAG</h1>
+
+            <div class="bag-layout">
+                <!-- Left Column: Bag Items Table -->
+                <section class="bag-items-card" aria-label="Shopping Bag Items">
+                    <div class="bag-table-header">
+                        <span>Item</span>
+                        <span>Delivery Method</span>
+                        <span class="text-right">Price</span>
+                    </div>
+
+                    <article class="bag-item-row">
+                        <!-- Item Info & Media Box -->
+                        <div class="bag-item__product">
+                            <div class="bag-item__media" role="group" aria-label="Classic Bootcut Stretch Denim image">
+                                <button type="button" class="wishlist-btn" aria-label="Add to Wishlist">&#9825;</button>
+                                <img src="https://as1.ftcdn.net/v2/jpg/00/92/79/54/1000_F_92795421_ir2zEULHnZvMQsG6QYbYSEo1QRQBe2ED.jpg"
+                                    alt="Classic Bootcut Stretch Denim in Dark Wash">
+                            </div>
+
+                            <div class="bag-item__details">
+                                <h2 class="bag-item__name">Classic Bootcut Stretch Denim</h2>
+                                <p class="bag-item__meta">Item #: 14410ABK10133</p>
+                                <p class="bag-item__meta">Quantity: 1</p>
+                                <p class="bag-item__meta">Waist: 31</p>
+                                <p class="bag-item__meta">Inseam: 32</p>
+                                <p class="bag-item__meta">Color: Dark Wash</p>
+
+                                <div class="bag-item__actions">
+                                    <button type="button" class="text-action-btn">Remove</button>
+                                    <button type="button" class="text-action-btn">Save For Later</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Delivery Method -->
+                        <div class="bag-item__delivery">
+                            <label class="delivery-option">
+                                <input type="radio" name="delivery-item-1" value="ship" checked>
+                                <span>Ship To Me</span>
+                            </label>
+
+                            <label class="delivery-option">
+                                <input type="radio" name="delivery-item-1" value="pickup">
+                                <span>
+                                    Pick Up In Store
+                                    <small class="delivery-subtext">Ready in 3 hours</small>
+                                </span>
+                            </label>
+                        </div>
+
+                        <!-- Price & Promo Note -->
+                        <div class="bag-item__price">
+                            <span class="price-amount">$79.99</span>
+                            <a href="/apparel/sales" class="offer-link">Offer Available</a>
+                        </div>
+                    </article>
+                </section>
+
+                <!-- Right Column: Order Summary & Payment Buttons -->
+                <aside class="order-summary" aria-label="Order Summary">
+                    <h2 class="order-summary__title">ORDER SUMMARY</h2>
+
+                    <div class="summary-rows">
+                        <div class="summary-row">
+                            <span>Subtotal:</span>
+                            <span>$79.99</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping:</span>
+                            <span>$&mdash;</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Tax:</span>
+                            <span>$&mdash;</span>
+                        </div>
+                    </div>
+
+                    <div class="summary-total">
+                        <span>Total:</span>
+                        <span>$79.99</span>
+                    </div>
+
+                    <p class="installment-note">
+                        or 4 interest-free payments of <strong>$20.00</strong> with <strong>Afterpay</strong>
+                    </p>
+
+                    <div class="checkout-actions">
+                        <a href="/sign-in.html" class="btn-checkout btn-checkout--primary">CHECKOUT</a>
+                        <button type="button" class="btn-checkout btn-checkout--express">Pay with G Pay</button>
+                        <button type="button" class="btn-checkout btn-checkout--paypal">PayPal Buy Now</button>
+                        <button type="button" class="btn-checkout btn-checkout--express">Afterpay</button>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <div id="siteFooter"></div>
+    <script src="js/nav.js"></script>
+</body>
+
+</html>

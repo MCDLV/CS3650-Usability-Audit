@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zara | Relaxed Carpenter Stretch Jean</title>
+    <link rel="stylesheet" href="../css/site.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+
+<body>
+    <div id="site-header"></div>
+
+    <main class="mens-pdp-page">
+        <div class="container">
+            <nav class="mens-breadcrumb" aria-label="Breadcrumb">
+                <a href="/index.html">Home</a>
+                <span aria-hidden="true">/</span>
+                <a href="/apparel/men.html">Men's Apparel</a>
+                <span aria-hidden="true">/</span>
+                <span>Relaxed Carpenter Stretch Jean</span>
+            </nav>
+
+            <section class="mens-pdp" aria-labelledby="mens-product-title">
+                <div class="mens-pdp__gallery">
+                    <button type="button" class="mens-pdp__fav-btn" aria-pressed="false"
+                        aria-label="Add Relaxed Carpenter Stretch Jean to favorites">
+                        <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                    </button>
+                    <img src="https://as1.ftcdn.net/v2/jpg/00/92/79/54/1000_F_92795421_ir2zEULHnZvMQsG6QYbYSEo1QRQBe2ED.jpg"
+                        alt="Relaxed Carpenter Stretch Jean in Dark Wash" class="mens-pdp__main-img">
+                </div>
+
+                <div class="mens-pdp__details">
+                    <p class="mens-pdp__badge">Exclusive</p>
+                    <h1 id="mens-product-title" class="mens-pdp__title">Relaxed Carpenter Stretch Jean</h1>
+                    <a href="apparel/mens.html" class="mens-pdp__brand">Zara Atelier</a>
+                    <p class="mens-pdp__price">$79.99</p>
+
+                    <div class="mens-pdp__block">
+                        <div class="mens-pdp__label-row">
+                            <span class="mens-pdp__label">Color: <strong id="selected-color-label">Dark Wash</strong></span>
+                        </div>
+                        <div class="mens-swatches" role="radiogroup" aria-label="Select color">
+                            <button type="button" class="mens-swatch is-selected" data-color="Dark Wash"
+                                aria-checked="true" role="radio" aria-label="Dark Wash"
+                                style="background-color: #262b33;"></button>
+                            <button type="button" class="mens-swatch" data-color="Washed Black"
+                                aria-checked="false" role="radio" aria-label="Washed Black"
+                                style="background-color: #161616;"></button>
+                        </div>
+                    </div>
+
+                    <div class="mens-pdp__block">
+                        <div class="mens-pdp__label-row">
+                            <span class="mens-pdp__label">Waist</span>
+                            <button type="button" id="open-size-guide-btn" class="mens-size-guide-trigger"
+                                aria-haspopup="dialog" aria-controls="size-guide-modal">
+                                <i class="fa-solid fa-ruler-horizontal" aria-hidden="true"></i>
+                                <span>Size Guide</span>
+                            </button>
+                        </div>
+                        <div class="mens-size-grid mens-size-grid--waist" role="radiogroup" aria-label="Waist size">
+                            <button type="button" class="mens-size-btn" data-waist="29" aria-checked="false" role="radio">29</button>
+                            <button type="button" class="mens-size-btn" data-waist="30" aria-checked="false" role="radio">30</button>
+                            <button type="button" class="mens-size-btn is-selected" data-waist="31" aria-checked="true" role="radio">31</button>
+                            <button type="button" class="mens-size-btn" data-waist="32" aria-checked="false" role="radio">32</button>
+                            <button type="button" class="mens-size-btn" data-waist="33" aria-checked="false" role="radio">33</button>
+                            <button type="button" class="mens-size-btn" data-waist="34" aria-checked="false" role="radio">34</button>
+                            <button type="button" class="mens-size-btn" data-waist="36" aria-checked="false" role="radio">36</button>
+                        </div>
+                    </div>
+
+                    <div class="mens-pdp__block">
+                        <div class="mens-pdp__label-row">
+                            <span class="mens-pdp__label">Inseam</span>
+                        </div>
+                        <div class="mens-size-grid mens-size-grid--inseam" role="radiogroup" aria-label="Inseam length">
+                            <button type="button" class="mens-size-btn" data-inseam="30" aria-checked="false" role="radio">30</button>
+                            <button type="button" class="mens-size-btn is-selected" data-inseam="32" aria-checked="true" role="radio">32</button>
+                            <button type="button" class="mens-size-btn" data-inseam="34" aria-checked="false" role="radio">34</button>
+                        </div>
+                    </div>
+
+                    <div class="mens-fulfillment" role="radiogroup" aria-label="Delivery method">
+                        <label class="mens-fulfillment__option is-active">
+                            <input type="radio" name="fulfillment" value="ship" checked>
+                            <span class="mens-fulfillment__text">
+                                <strong>SHIP IT</strong>
+                            </span>
+                        </label>
+
+                        <label class="mens-fulfillment__option">
+                            <input type="radio" name="fulfillment" value="pickup">
+                            <span class="mens-fulfillment__text">
+                                <strong>FREE PICK UP</strong> at <a href="support/store-locator.html"
+                                    class="mens-inline-link">Store Locator</a>
+                                <small>Select size to view earliest availability</small>
+                            </span>
+                        </label>
+                    </div>
+
+                    <div class="mens-pdp__cta-group">
+                        <a href="/bag.html" id="mens-add-to-bag-btn" class="mens-add-to-bag-btn">ADD TO BAG</a>
+                        <p id="mens-bag-status" class="mens-pdp__status" role="status" aria-live="polite">
+                            Selected: Waist 31 &middot; Inseam 32 &middot; Dark Wash
+                        </p>
+                    </div>
+
+                    <button type="button" class="mens-pdp__wishlist-link">
+                        <i class="fa-regular fa-bookmark" aria-hidden="true"></i>
+                        <span>Add to Wish List</span>
+                    </button>
+
+                    <div class="mens-pdp__perks">
+                        <p class="mens-pdp__installment">
+                            Pay 4 interest-free payments of <strong>$20.00</strong> with
+                            <span class="mens-pdp__accent">Installments</span>
+                        </p>
+                        <p class="mens-pdp__promo">
+                            <strong>Get 15% off</strong> your first member order when enrolled in rewards, plus earn
+                            points on every purchase.
+                        </p>
+                    </div>
+
+                    <div class="mens-pdp__accordions">
+                        <details class="mens-accordion" open>
+                            <summary class="mens-accordion__summary">Details</summary>
+                            <div class="mens-accordion__body">
+                                <p>
+                                    Built for everyday versatility, the Relaxed Carpenter Stretch Jean pairs a roomy leg
+                                    profile with subtle stretch recovery for all-day movement.
+                                </p>
+                                <ul>
+                                    <li>Low-stretch comfort denim with utility side pocket</li>
+                                    <li>Relaxed fit through seat and thigh</li>
+                                    <li>Item #: 14410MNS20481</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <details class="mens-accordion">
+                            <summary class="mens-accordion__summary">Fabric + Care</summary>
+                            <div class="mens-accordion__body">
+                                <p>98% Cotton, 2% Elastane. Machine wash cold separately; do not bleach; tumble dry low.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Sizes & Fits Modal -->
+    <div id="size-guide-modal" class="size-modal" role="dialog" aria-modal="true"
+        aria-labelledby="size-modal-title" hidden>
+        <div class="size-modal__backdrop" data-close-modal></div>
+        <div class="size-modal__panel">
+            <div class="size-modal__topbar">
+                <h2 class="size-modal__eyebrow">Sizes &amp; Fits</h2>
+                <button type="button" id="close-size-guide-btn" class="size-modal__close"
+                    aria-label="Close Sizes & Fits modal">&times;</button>
+            </div>
+
+            <div class="size-modal__body">
+                <h3 id="size-modal-title" class="size-modal__product-title">RELAXED CARPENTER STRETCH JEAN</h3>
+                <p class="size-modal__brand">ZARA ATELIER</p>
+
+                <h4 class="size-modal__table-heading">Men's Denim Sizing</h4>
+                <div class="size-modal__table-wrap">
+                    <table class="size-modal__table">
+                        <thead>
+                            <tr>
+                                <th scope="col">WAIST (SIZE)</th>
+                                <th scope="col">FIT PROFILE</th>
+                                <th scope="col">EU</th>
+                                <th scope="col">UK</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>29</td>
+                                <td>Slim / Relaxed</td>
+                                <td>39</td>
+                                <td>29</td>
+                            </tr>
+                            <tr>
+                                <td>30</td>
+                                <td>Relaxed</td>
+                                <td>40</td>
+                                <td>30</td>
+                            </tr>
+                            <tr>
+                                <td>31</td>
+                                <td>Relaxed</td>
+                                <td>41</td>
+                                <td>31</td>
+                            </tr>
+                            <tr>
+                                <td>32</td>
+                                <td>Relaxed</td>
+                                <td>42</td>
+                                <td>32</td>
+                            </tr>
+                            <tr>
+                                <td>33</td>
+                                <td>Relaxed</td>
+                                <td>43</td>
+                                <td>33</td>
+                            </tr>
+                            <tr>
+                                <td>34</td>
+                                <td>Relaxed</td>
+                                <td>44</td>
+                                <td>34</td>
+                            </tr>
+                            <tr>
+                                <td>36</td>
+                                <td>Relaxed</td>
+                                <td>46</td>
+                                <td>36</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="siteFooter"></div>
+    <script src="../js/nav.js"></script>
+    <script>
+        (function () {
+            const modal = document.getElementById("size-guide-modal");
+            const openBtn = document.getElementById("open-size-guide-btn");
+            const closeBtn = document.getElementById("close-size-guide-btn");
+            const backdrop = modal ? modal.querySelector("[data-close-modal]") : null;
+            const statusEl = document.getElementById("mens-bag-status");
+            const colorLabel = document.getElementById("selected-color-label");
+
+            let selectedColor = "Dark Wash";
+            let selectedWaist = "31";
+            let selectedInseam = "32";
+
+            function updateStatus() {
+                if (statusEl) {
+                    statusEl.textContent =
+                        "Selected: Waist " +
+                        selectedWaist +
+                        " · Inseam " +
+                        selectedInseam +
+                        " · " +
+                        selectedColor;
+                }
+            }
+
+            function openModal() {
+                if (!modal) return;
+                modal.hidden = false;
+                document.body.style.overflow = "hidden";
+                if (closeBtn) closeBtn.focus();
+            }
+
+            function closeModal() {
+                if (!modal) return;
+                modal.hidden = true;
+                document.body.style.overflow = "";
+                if (openBtn) openBtn.focus();
+            }
+
+            if (openBtn) {
+                openBtn.addEventListener("click", openModal);
+            }
+            if (closeBtn) {
+                closeBtn.addEventListener("click", closeModal);
+            }
+            if (backdrop) {
+                backdrop.addEventListener("click", closeModal);
+            }
+
+            document.addEventListener("keydown", function (event) {
+                if (event.key === "Escape" && modal && !modal.hidden) {
+                    closeModal();
+                }
+            });
+
+            document.querySelectorAll(".mens-swatch").forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    document.querySelectorAll(".mens-swatch").forEach(function (el) {
+                        el.classList.remove("is-selected");
+                        el.setAttribute("aria-checked", "false");
+                    });
+                    btn.classList.add("is-selected");
+                    btn.setAttribute("aria-checked", "true");
+                    selectedColor = btn.dataset.color || "Dark Wash";
+                    if (colorLabel) colorLabel.textContent = selectedColor;
+                    updateStatus();
+                });
+            });
+
+            document.querySelectorAll(".mens-size-grid--waist .mens-size-btn").forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    document.querySelectorAll(".mens-size-grid--waist .mens-size-btn").forEach(function (el) {
+                        el.classList.remove("is-selected");
+                        el.setAttribute("aria-checked", "false");
+                    });
+                    btn.classList.add("is-selected");
+                    btn.setAttribute("aria-checked", "true");
+                    selectedWaist = btn.dataset.waist || "31";
+                    updateStatus();
+                });
+            });
+
+            document.querySelectorAll(".mens-size-grid--inseam .mens-size-btn").forEach(function (btn) {
+                btn.addEventListener("click", function () {
+                    document.querySelectorAll(".mens-size-grid--inseam .mens-size-btn").forEach(function (el) {
+                        el.classList.remove("is-selected");
+                        el.setAttribute("aria-checked", "false");
+                    });
+                    btn.classList.add("is-selected");
+                    btn.setAttribute("aria-checked", "true");
+                    selectedInseam = btn.dataset.inseam || "32";
+                    updateStatus();
+                });
+            });
+
+            document.querySelectorAll(".mens-fulfillment__option input[type='radio']").forEach(function (radio) {
+                radio.addEventListener("change", function () {
+                    document.querySelectorAll(".mens-fulfillment__option").forEach(function (row) {
+                        row.classList.remove("is-active");
+                    });
+                    if (radio.closest(".mens-fulfillment__option")) {
+                        radio.closest(".mens-fulfillment__option").classList.add("is-active");
+                    }
+                });
+            });
+        })();
+    </script>
+</body>
+
+</html>
